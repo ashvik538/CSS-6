@@ -1,0 +1,66 @@
+/*#container{
+    border: 2px solid;
+}
+#container + p{
+    background-color: yellow;
+}*/
+/*a:link{
+    color: hsl(197, 100%, 50%);
+}
+a:hover{
+    color: black;
+    font-size: 1.1em;
+}
+a:active{
+    color:red;
+    font-size: 1.1em;
+}
+a:visited{
+    color: green;
+}*/
+/*li:hover{
+    background-color: yellow;
+
+}
+li:not(:hover){
+    background-color: blue;
+}*/
+/*li:nth-child(3n+2){
+    background-color: brown;
+}*/
+/*#greeting p{
+    background-color: blue;
+    padding: 10px;
+    display: none;
+}
+#greeting:hover p{
+    display: block;
+}*/
+h1::first-letter{
+    font-size: 2em;
+    font-style: italic;
+}
+p::first-line{
+    background-color: blue;
+}
+p::selection{
+    color:brown;
+    background-color: green;
+}
+#fruit li::before{
+    
+}
+#apple::after{
+    content:"🍎" ;
+}
+#orange::after{
+    content:"🍊" ;
+}
+#banana::after{
+    content:"🍌" ;
+}
+#fruit li::marker{
+     content:"✔";
+     color: green;
+     font-size: 1.2em;
+}
